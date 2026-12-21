@@ -2,6 +2,8 @@
 
 
 
- 1:   Fenetre 2d avec une voiture ( vue de dessus)
- 2:   Voiture qui peut tourner a gauche et a droite avec le rotary sensor
- 4:   
+ 1:   creer une Fenetre 2d avec une voiture ( vue de dessus)
+ 2:   faire que la voiture puisse tourner a gauche et a droite avec le rotary sensor 
+ 4:   ajouter des décors 
+ 5;   creer le systeme d'obstacles aléatoires
+ 6: ?
